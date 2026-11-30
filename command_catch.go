@@ -15,8 +15,6 @@ func commandCatch(cfg *config, args []string) error {
 
 	pokemonDetails, err := cfg.pokeapiClient.GetPokemon(pokemonName)
 	if err != nil {
-		// fmt.Printf("error --- %v", err)
-		// fmt.Printf("pokemon --- %v", pokemonDetails)
 		return err
 	}
 
